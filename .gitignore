@@ -1,0 +1,25 @@
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Android
+local.properties
+*.iml
+
+# IDE
+.idea/
+.vscode/
+
+# Signing keys and secrets
+*.jks
+*.keystore
+key.properties
+
+# OS
+.DS_Store
+Thumbs.db
